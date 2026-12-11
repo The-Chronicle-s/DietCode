@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local runtime state & databases
+.ghostpaper_data/
+.ghostpaper_data.bak/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+.env
+*.log

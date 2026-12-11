@@ -1,0 +1,56 @@
+{
+  "_comment": "Cloudflare WAF, TLS 1.3, and DDoS Deployment Policy Template for Ghost Paper (External Configuration - Not Active Locally)",
+  "ssl_tls": {
+    "ssl_mode": "strict",
+    "min_tls_version": "1.3",
+    "always_use_https": true,
+    "automatic_https_rewrites": true,
+    "hsts": {
+      "enabled": true,
+      "max_age": 63072000,
+      "include_subdomains": true,
+      "preload": true
+    }
+  },
+  "ddos_protection": {
+    "http_ddos_ruleset": "enabled",
+    "sensitivity_level": "high",
+    "mitigation_action": "managed_challenge",
+    "under_attack_mode_at_release_window": "recommended_if_anomaly_detected"
+  },
+  "waf_custom_rules": [
+    {
+      "name": "Block internal and dotfile probing",
+      "expression": "(http.request.uri.path matches \"^/(internal|kms|keys|db|postgres|redis|metrics|\\.env|\\.git)\")",
+      "action": "block"
+    },
+    {
+      "name": "Challenge or block known vulnerability scanners",
+      "expression": "(lower(http.user_agent) contains \"sqlmap\" or lower(http.user_agent) contains \"nikto\" or lower(http.user_agent) contains \"nmap\" or lower(http.user_agent) contains \"hydra\")",
+      "action": "block"
+    },
+    {
+      "name": "Restrict admin paths to trusted country/IP list or mTLS",
+      "expression": "(starts_with(http.request.uri.path, \"/admin\") or starts_with(http.request.uri.path, \"/api/v1/admin\")) and not ip.src in $trusted_admin_ips",
+      "action": "block"
+    }
+  ],
+  "rate_limiting_rules": [
+    {
+      "name": "Auth and trustee brute-force edge limit",
+      "expression": "(starts_with(http.request.uri.path, \"/api/v1/auth\") or starts_with(http.request.uri.path, \"/login\"))",
+      "requests_per_period": 10,
+      "period_seconds": 60,
+      "mitigation_timeout_seconds": 600,
+      "action": "block"
+    },
+    {
+      "name": "General API edge limit (preserves offline centre sync burst)",
+      "expression": "(starts_with(http.request.uri.path, \"/api/\"))",
+      "requests_per_period": 120,
+      "period_seconds": 60,
+      "mitigation_timeout_seconds": 60,
+      "action": "managed_challenge"
+    }
+  ]
+}
