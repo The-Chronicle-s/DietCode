@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "synthetic_test_data": true,
+  "papers": [
+    {
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "paper_id": "PAPER-A-V1",
+      "paper_version": "A-v1",
+      "set_type": "A",
+      "question_ids": [1, 2, 5, 6, 7, 8, 11, 12],
+      "question_count": 8,
+      "topic_distribution": {
+        "Math": 3,
+        "Physics": 3,
+        "Chemistry": 2
+      },
+      "generated_at": "2026-12-10T08:30:00+05:30",
+      "created_at": "2026-12-10T08:30:05+05:30",
+      "paper_status": "DISTRIBUTED",
+      "content_fingerprint": null
+    },
+    {
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "paper_id": "PAPER-A-V2",
+      "paper_version": "A-v2",
+      "set_type": "A",
+      "question_ids": [3, 4, 5, 6, 12, 13],
+      "question_count": 6,
+      "topic_distribution": {
+        "Math": 3,
+        "Physics": 1,
+        "Chemistry": 2
+      },
+      "generated_at": "2026-12-10T08:31:00+05:30",
+      "created_at": "2026-12-10T08:31:05+05:30",
+      "paper_status": "DISTRIBUTED",
+      "content_fingerprint": null
+    },
+    {
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "paper_id": "PAPER-B-V1",
+      "paper_version": "B-v1",
+      "set_type": "B",
+      "question_ids": [9, 10, 14, 15, 11, 13],
+      "question_count": 6,
+      "topic_distribution": {
+        "Physics": 2,
+        "Chemistry": 4
+      },
+      "generated_at": "2026-12-09T16:00:00+05:30",
+      "created_at": "2026-12-09T16:00:10+05:30",
+      "paper_status": "PREPARED",
+      "content_fingerprint": null
+    }
+  ],
+  "assignments": [
+    {
+      "assignment_id": "ASN-001",
+      "exam_id": "EXAM-2026-DEMO",
+      "center_id": "C001",
+      "paper_id": "PAPER-A-V1",
+      "paper_version": "A-v1",
+      "set_type": "A",
+      "assigned_at": "2026-12-10T08:32:00+05:30",
+      "delivery_status": "DELIVERED",
+      "delivered_at": "2026-12-10T08:35:00+05:30",
+      "received_at": "2026-12-10T08:35:10+05:30",
+      "assignment_status": "ASSIGNED"
+    },
+    {
+      "assignment_id": "ASN-002",
+      "exam_id": "EXAM-2026-DEMO",
+      "center_id": "C002",
+      "paper_id": "PAPER-A-V2",
+      "paper_version": "A-v2",
+      "set_type": "A",
+      "assigned_at": "2026-12-10T08:32:00+05:30",
+      "delivery_status": "DELIVERED",
+      "delivered_at": "2026-12-10T08:36:00+05:30",
+      "received_at": "2026-12-10T08:36:05+05:30",
+      "assignment_status": "ASSIGNED"
+    },
+    {
+      "assignment_id": "ASN-003",
+      "exam_id": "EXAM-2026-DEMO",
+      "center_id": "C003",
+      "paper_id": "PAPER-A-V1",
+      "paper_version": "A-v1",
+      "set_type": "A",
+      "assigned_at": "2026-12-10T08:32:00+05:30",
+      "delivery_status": "DELIVERED",
+      "delivered_at": "2026-12-10T08:34:00+05:30",
+      "received_at": "2026-12-10T08:34:15+05:30",
+      "assignment_status": "ASSIGNED"
+    },
+    {
+      "assignment_id": "ASN-004",
+      "exam_id": "EXAM-2026-DEMO",
+      "center_id": "C004",
+      "paper_id": "PAPER-A-V2",
+      "paper_version": "A-v2",
+      "set_type": "A",
+      "assigned_at": "2026-12-10T08:32:00+05:30",
+      "delivery_status": "FAILED",
+      "delivered_at": null,
+      "received_at": null,
+      "assignment_status": "ASSIGNED"
+    },
+    {
+      "assignment_id": "ASN-005",
+      "exam_id": "EXAM-2026-DEMO",
+      "center_id": "C004",
+      "paper_id": "PAPER-B-V1",
+      "paper_version": "B-v1",
+      "set_type": "B",
+      "assigned_at": "2026-12-09T17:00:00+05:30",
+      "delivery_status": "DELIVERED",
+      "delivered_at": "2026-12-09T17:05:00+05:30",
+      "received_at": "2026-12-09T17:05:12+05:30",
+      "assignment_status": "ASSIGNED"
+    },
+    {
+      "assignment_id": "ASN-006",
+      "exam_id": "EXAM-2026-DEMO",
+      "center_id": "C005",
+      "paper_id": "PAPER-B-V1",
+      "paper_version": "B-v1",
+      "set_type": "B",
+      "assigned_at": "2026-12-09T17:00:00+05:30",
+      "delivery_status": "DELIVERED",
+      "delivered_at": "2026-12-09T17:06:00+05:30",
+      "received_at": "2026-12-09T17:06:10+05:30",
+      "assignment_status": "ASSIGNED"
+    }
+  ],
+  "activations": [
+    {
+      "activation_id": "ACT-001",
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "center_id": "C001",
+      "paper_id": "PAPER-A-V1",
+      "paper_version": "A-v1",
+      "set_type": "A",
+      "activated_at": "2026-12-10T09:00:00+05:30",
+      "activation_reason": "PRIMARY_SET_A_RELEASE",
+      "authorization_reference": null,
+      "activation_status": "ACTIVE"
+    },
+    {
+      "activation_id": "ACT-002",
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "center_id": "C002",
+      "paper_id": "PAPER-A-V2",
+      "paper_version": "A-v2",
+      "set_type": "A",
+      "activated_at": "2026-12-10T09:00:00+05:30",
+      "activation_reason": "PRIMARY_SET_A_RELEASE",
+      "authorization_reference": null,
+      "activation_status": "ACTIVE"
+    },
+    {
+      "activation_id": "ACT-003",
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "center_id": "C003",
+      "paper_id": "PAPER-A-V1",
+      "paper_version": "A-v1",
+      "set_type": "A",
+      "activated_at": "2026-12-10T09:00:00+05:30",
+      "activation_reason": "PRIMARY_SET_A_RELEASE",
+      "authorization_reference": null,
+      "activation_status": "ACTIVE"
+    },
+    {
+      "activation_id": "ACT-004",
+      "exam_id": "EXAM-2026-DEMO",
+      "exam_session_id": "SESSION-1",
+      "center_id": "C004",
+      "paper_id": "PAPER-B-V1",
+      "paper_version": "B-v1",
+      "set_type": "B",
+      "activated_at": "2026-12-10T09:05:00+05:30",
+      "activation_reason": "BACKUP_SET_B_FALLBACK",
+      "authorization_reference": null,
+      "activation_status": "ACTIVE"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "topic": "Math",
+    "text": "What is the derivative of f(x) = 3x^2 + 5x - 7 with respect to x?",
+    "keywords": ["derivative", "polynomial", "calculus"],
+    "options": ["6x + 5", "3x + 5", "6x - 7", "6x^2 + 5"]
+  },
+  {
+    "id": 2,
+    "topic": "Math",
+    "text": "If the determinant of a 2x2 matrix A is zero, which property holds true?",
+    "keywords": ["determinant", "matrix", "zero"],
+    "options": [
+      "The matrix is singular and non-invertible",
+      "The matrix is always symmetric",
+      "The matrix has orthogonal columns",
+      "The matrix equals the identity matrix"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Math",
+    "text": "What is the probability of rolling a sum of 7 with two fair six-sided dice?",
+    "keywords": ["probability", "sum", "dice"],
+    "options": ["1/6", "1/12", "5/36", "7/36"]
+  },
+  {
+    "id": 4,
+    "topic": "Math",
+    "text": "Which value represents the definite integral of cos(x) from 0 to pi/2?",
+    "keywords": ["integral", "cosine", "definite"],
+    "options": ["1", "0", "-1", "pi/2"]
+  },
+  {
+    "id": 5,
+    "topic": "Math",
+    "text": "In a geometric progression with first term 2 and common ratio 3, what is the fourth term?",
+    "keywords": ["geometric", "progression", "ratio"],
+    "options": ["54", "18", "162", "24"]
+  },
+  {
+    "id": 6,
+    "topic": "Physics",
+    "text": "According to Newton's second law, what happens to acceleration if net force doubles and mass stays constant?",
+    "keywords": ["Newton", "acceleration", "force", "mass"],
+    "options": [
+      "It doubles",
+      "It halves",
+      "It remains constant",
+      "It quadruples"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Physics",
+    "text": "Which law of thermodynamics states that the total entropy of an isolated system can never decrease over time?",
+    "keywords": ["thermodynamics", "entropy", "isolated"],
+    "options": [
+      "Second law of thermodynamics",
+      "First law of thermodynamics",
+      "Zeroth law of thermodynamics",
+      "Third law of thermodynamics"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Physics",
+    "text": "What is the SI unit of electrical resistance used in Ohm's law?",
+    "keywords": ["electrical", "resistance", "Ohm"],
+    "options": ["Ohm", "Volt", "Ampere", "Watt"]
+  },
+  {
+    "id": 9,
+    "topic": "Physics",
+    "text": "When light passes from air into glass, which property of the wave remains unchanged?",
+    "keywords": ["light", "glass", "wave", "unchanged"],
+    "options": ["Frequency", "Wavelength", "Speed", "Direction"]
+  },
+  {
+    "id": 10,
+    "topic": "Physics",
+    "text": "What is the escape velocity from Earth's surface approximately equal to?",
+    "keywords": ["escape", "velocity", "Earth"],
+    "options": ["11.2 km/s", "9.8 km/s", "7.9 km/s", "15.4 km/s"]
+  },
+  {
+    "id": 11,
+    "topic": "Chemistry",
+    "text": "What is the pH of a neutral aqueous solution at 25 degrees Celsius?",
+    "keywords": ["pH", "neutral", "aqueous"],
+    "options": ["7", "0", "14", "1"]
+  },
+  {
+    "id": 12,
+    "topic": "Chemistry",
+    "text": "Which type of chemical bond involves the unequal sharing of electrons between two atoms?",
+    "keywords": ["chemical", "bond", "electrons"],
+    "options": [
+      "Polar covalent bond",
+      "Nonpolar covalent bond",
+      "Ionic bond",
+      "Metallic bond"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Chemistry",
+    "text": "In the periodic table, which group contains the noble gases with full valence electron shells?",
+    "keywords": ["periodic", "noble", "valence"],
+    "options": ["Group 18", "Group 1", "Group 17", "Group 2"]
+  },
+  {
+    "id": 14,
+    "topic": "Chemistry",
+    "text": "What happens to the rate of a chemical reaction when a suitable catalyst is added?",
+    "keywords": ["rate", "reaction", "catalyst"],
+    "options": [
+      "It increases by lowering activation energy",
+      "It decreases by raising activation energy",
+      "It stops completely at equilibrium",
+      "It shifts the equilibrium constant"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Chemistry",
+    "text": "Which gas law states that the volume of a fixed amount of gas is inversely proportional to its pressure at constant temperature?",
+    "keywords": ["gas", "volume", "pressure", "temperature"],
+    "options": [
+      "Boyle's law",
+      "Charles's law",
+      "Avogadro's law",
+      "Dalton's law"
+    ]
+  }
+]
